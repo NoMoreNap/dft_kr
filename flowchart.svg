@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1500" viewBox="0 0 1180 1500">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#222"/>
+    </marker>
+    <style>
+      text {
+        font-family: "Times New Roman", serif;
+        font-size: 28px;
+        fill: #111;
+      }
+      .small {
+        font-size: 24px;
+      }
+      .box {
+        fill: #fff;
+        stroke: #222;
+        stroke-width: 3;
+      }
+      .line {
+        stroke: #222;
+        stroke-width: 3;
+        fill: none;
+        marker-end: url(#arrow);
+      }
+      .plain-line {
+        stroke: #222;
+        stroke-width: 3;
+        fill: none;
+      }
+    </style>
+  </defs>
+
+  <rect width="1180" height="1500" fill="#ffffff"/>
+
+  <ellipse class="box" cx="590" cy="70" rx="170" ry="48"/>
+  <text x="590" y="80" text-anchor="middle">Начало</text>
+
+  <line class="line" x1="590" y1="118" x2="590" y2="175"/>
+
+  <rect class="box" x="350" y="175" width="480" height="90" rx="8"/>
+  <text x="590" y="212" text-anchor="middle">Вывод приветствия</text>
+  <text x="590" y="245" text-anchor="middle" class="small">и создание объекта чтения ввода</text>
+
+  <line class="line" x1="590" y1="265" x2="590" y2="330"/>
+
+  <path class="box" d="M 590 330 L 840 425 L 590 520 L 340 425 Z"/>
+  <text x="590" y="405" text-anchor="middle">Выбор способа</text>
+  <text x="590" y="438" text-anchor="middle">ввода данных</text>
+
+  <line class="line" x1="340" y1="425" x2="190" y2="425"/>
+  <text x="255" y="400" text-anchor="middle" class="small">0</text>
+  <ellipse class="box" cx="140" cy="425" rx="90" ry="42"/>
+  <text x="140" y="434" text-anchor="middle">Выход</text>
+
+  <path class="plain-line" d="M 590 520 L 590 585"/>
+  <line class="line" x1="590" y1="585" x2="360" y2="585"/>
+  <line class="line" x1="590" y1="585" x2="820" y2="585"/>
+  <text x="500" y="555" text-anchor="middle" class="small">1</text>
+  <text x="682" y="555" text-anchor="middle" class="small">2</text>
+
+  <rect class="box" x="90" y="545" width="270" height="80" rx="8"/>
+  <text x="225" y="579" text-anchor="middle">Ввод ряда</text>
+  <text x="225" y="610" text-anchor="middle" class="small">с клавиатуры</text>
+
+  <rect class="box" x="820" y="545" width="270" height="80" rx="8"/>
+  <text x="955" y="579" text-anchor="middle">Чтение ряда</text>
+  <text x="955" y="610" text-anchor="middle" class="small">из файла</text>
+
+  <path class="plain-line" d="M 225 625 L 225 700 L 590 700"/>
+  <path class="plain-line" d="M 955 625 L 955 700 L 590 700"/>
+  <line class="line" x1="590" y1="700" x2="590" y2="755"/>
+
+  <path class="box" d="M 590 755 L 815 835 L 590 915 L 365 835 Z"/>
+  <text x="590" y="828" text-anchor="middle">Данные</text>
+  <text x="590" y="861" text-anchor="middle">корректны?</text>
+
+  <path class="plain-line" d="M 365 835 L 260 835 L 260 425 L 340 425"/>
+  <text x="320" y="810" text-anchor="middle" class="small">нет</text>
+
+  <line class="line" x1="590" y1="915" x2="590" y2="980"/>
+  <text x="620" y="955" class="small">да</text>
+
+  <rect class="box" x="350" y="980" width="480" height="90" rx="8"/>
+  <text x="590" y="1017" text-anchor="middle">Меню обработки</text>
+  <text x="590" y="1050" text-anchor="middle" class="small">текущей выборки</text>
+
+  <line class="line" x1="590" y1="1070" x2="590" y2="1135"/>
+
+  <path class="box" d="M 590 1135 L 870 1240 L 590 1345 L 310 1240 Z"/>
+  <text x="590" y="1210" text-anchor="middle">Выбор действия</text>
+  <text x="590" y="1243" text-anchor="middle" class="small">просмотр, коррекция, ДПФ,</text>
+  <text x="590" y="1274" text-anchor="middle" class="small">сохранение, новый ввод, выход</text>
+
+  <line class="line" x1="310" y1="1240" x2="160" y2="1240"/>
+  <text x="240" y="1215" text-anchor="middle" class="small">0</text>
+  <ellipse class="box" cx="105" cy="1240" rx="92" ry="42"/>
+  <text x="105" y="1249" text-anchor="middle">Конец</text>
+
+  <path class="plain-line" d="M 590 1345 L 590 1405 L 1010 1405 L 1010 425 L 840 425"/>
+  <text x="710" y="1385" text-anchor="middle" class="small">7 - новый набор данных</text>
+
+  <path class="plain-line" d="M 870 1240 L 1035 1240 L 1035 980 L 830 980"/>
+  <text x="964" y="1215" text-anchor="middle" class="small">1,2,3,4,5,6</text>
+
+  <rect class="box" x="700" y="1110" width="330" height="85" rx="8"/>
+  <text x="865" y="1146" text-anchor="middle">Выполнение</text>
+  <text x="865" y="1177" text-anchor="middle" class="small">выбранной операции</text>
+
+  <line class="line" x1="870" y1="1240" x2="865" y2="1195"/>
+  <path class="plain-line" d="M 865 1110 L 865 1025 L 830 1025"/>
+</svg>
